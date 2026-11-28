@@ -18,7 +18,7 @@ Clipy Local is not the full Clipy app. The full Clipy app is available for multi
 - **Web:** [Use Clipy online](https://clipy.online/).
 - **Desktop:** [Download the full Clipy app](https://clipy.online/download).
 
-The full Clipy app offers share links, AI features, search across recordings and team workspaces. Clipy Local and the full Clipy app can be installed side by side.
+
 
 
 ## Build it
