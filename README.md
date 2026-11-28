@@ -167,27 +167,29 @@ agent the [agent-readable version](https://clipy.online/video/f8lshuommnk5.arec)
 | **Draw on the page while you talk** | **Start from any tab in one click** |
 | <img src=".github/assets/draw-on-page.png" alt="Drawing on a web page during a Clipy recording"> | <img src=".github/assets/start-recording.png" alt="Starting a Clipy recording from the current tab with camera and mic"> |
 
+
 ## Get Clipy
 
-| App | Get it |
-| --- | --- |
-| Desktop app for macOS and Windows | [clipy.online/download](https://clipy.online/download), or build it from this repository (below) |
-| Chrome extension | [Chrome Web Store](https://chromewebstore.google.com/detail/clipy-screen-recorder-for/kpoeghpnpjdaglohmnemgkljahinendl) |
-| iPhone, iPad and Android | [clipy.online/download](https://clipy.online/download) |
-| Command line (macOS, Windows, Linux) | `npm i -g @clipy/cli` |
-| In the browser, nothing to install | [clipy.online](https://clipy.online) |
+App | Get it
+--- | ---
+Desktop app for macOS and Windows | [Download Clipy](https://clipy.online/download), or build it from this repository (below)
+iPhone and iPad | [Download on the App Store](https://apps.apple.com/app/clipy-screen-recorder/id6836756677)
+Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=online.clipy.android)
+Chrome extension | [Chrome Web Store](https://chromewebstore.google.com/)
+Web app | [Use Clipy online](https://clipy.online/)
+Command line (macOS, Windows, Linux) | `npm i -g @clipy/cli`
 
-The full product docs live at [clipy.online/docs](https://clipy.online/docs).
 
-## Record with the Clipy app
 
-1. Download Clipy from [clipy.online/download](https://clipy.online/download)
-   or add the [Chrome extension](https://chromewebstore.google.com/detail/clipy-screen-recorder-for/kpoeghpnpjdaglohmnemgkljahinendl).
-2. Pick a tab, window or screen, and turn the camera and mic on or off.
-3. Record and talk. Draw on the page, or hold Control in the desktop app to
-   highlight what you mean.
-4. Stop. The link is already copied.
-5. Send it to a person, or paste it into your AI agent.
+## Get started
+
+Choose the version of Clipy that works for you:
+
+- **iPhone and iPad:** [Download Clipy from the App Store](https://apps.apple.com/app/clipy-screen-recorder/id6836756677).
+- **Android:** [Get Clipy on Google Play](https://play.google.com/store/apps/details?id=online.clipy.android).
+- **Web:** [Open Clipy online](https://clipy.online/).
+- **Desktop:** [Download Clipy for macOS and Windows](https://clipy.online/download).
+- **Chrome:** [Get the Chrome extension](https://chromewebstore.google.com/).
 
 ## Try Clipy and help shape it
 
