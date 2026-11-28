@@ -196,8 +196,9 @@ Choose the version of Clipy that works for you:
 We build Clipy with the people who use it. Tell us how the Chrome extension,
 the iPhone and Android apps, the web app and the desktop app work for you.
 
-1. Get the [Chrome extension](https://chromewebstore.google.com/detail/clipy-screen-recorder-for/kpoeghpnpjdaglohmnemgkljahinendl), or the apps from
-   [clipy.online/download](https://clipy.online/download).
+
+1. Get the [Chrome extension](https://chromewebstore.google.com/), [iPhone and iPad app](https://apps.apple.com/app/clipy-screen-recorder/id6836756677), [Android app](https://play.google.com/store/apps/details?id=online.clipy.android), or [use Clipy on the web](https://clipy.online/).
+
 2. Use it for something real: a bug report, a demo, a walkthrough for a
    teammate.
 3. When something does not work the way you expected, record it with Clipy
